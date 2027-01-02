@@ -1,0 +1,61 @@
+﻿@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>Sobre o Equinox Project</h1>
+<p class="lead">
+    O Equinox Project é uma aplicação de código aberto em ASP.NET para gestão de clientes,
+    que demonstra na prática conceitos modernos de arquitetura de software. Conheça as principais funcionalidades.
+</p>
+
+<div class="row mb-4">
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h2 class="card-title h5">Gestão de clientes</h2>
+                <p class="card-text">Qualquer visitante pode listar os clientes e ver os detalhes. Cadastrar, editar e excluir exige login e permissão.</p>
+                <a class="btn btn-primary mt-auto align-self-start" asp-area="" asp-controller="Customer" asp-action="Index">Ver clientes</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="card-title h5">Regras de validação</h2>
+                <p class="card-text">O nome deve ter de 2 a 150 caracteres, o e-mail precisa ser válido e não pode estar em uso por outro cliente, e a idade mínima é de 18 anos.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="card-title h5">Histórico de alterações</h2>
+                <p class="card-text">Cada cadastro, edição e exclusão é registrado como um evento. O histórico do cliente mostra a ação, a data, os dados e o usuário responsável.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="card-title h5">Contas e permissões</h2>
+                <p class="card-text">Registro e login com ASP.NET Identity. Há uma permissão para cadastrar e editar clientes e outra, separada, para excluir.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="card-title h5">API REST</h2>
+                <p class="card-text">As mesmas operações de clientes também estão disponíveis por uma API, com documentação interativa no Swagger.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="card-title h5">Arquitetura</h2>
+                <p class="card-text">O projeto é organizado em camadas e aplica DDD, CQRS e Event Sourcing para separar as responsabilidades.</p>
+            </div>
+        </div>
+    </div>
+</div>
